@@ -1,0 +1,9 @@
+{
+  "name": "Circolo Italiano di Joinville",
+  "short_name": "Circolo",
+  "start_url": "/circolo-joinville/",
+  "display": "browser",
+  "background_color": "#f4f1ea",
+  "theme_color": "#1e4636",
+  "icons": [{ "src": "/circolo-joinville/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
