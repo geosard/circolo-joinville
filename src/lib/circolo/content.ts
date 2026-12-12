@@ -22,6 +22,9 @@ export const ORG = {
   danteSite: "http://www.ladantejoinville.com.br/",
   facebook: "https://www.facebook.com/circoloitalianojoinville/",
   map: "https://www.google.com/maps/search/?api=1&query=Rua+Professora+Senhorinha+Soares+62+Anita+Garibaldi+Joinville",
+  /** Recadastro já usado na bio do Instagram. Não é ficha de novo sócio. */
+  memberForm:
+    "https://docs.google.com/forms/d/e/1FAIpQLSdOcQDlWp9eGLIXUdjNrrm-XGWyPOSBqeNj-vfgXwBRCpkabw/viewform",
 } as const;
 
 export function asset(path: string) {

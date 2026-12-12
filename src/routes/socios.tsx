@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { EmptyPage, PageIntro, Pagination } from "@/components/site/chrome";
-import { convenios, quadros, readPage, slicePage, waLink } from "@/lib/circolo/content";
+import { convenios, ORG, quadros, readPage, slicePage, waLink } from "@/lib/circolo/content";
 
 const SIZE = 6;
 
@@ -50,6 +50,23 @@ function Socios() {
           Pedir a ficha
         </a>
       </div>
+
+      <section id="cadastro" className="mx-auto max-w-5xl px-4 pb-4">
+        <h2 className="font-serif text-2xl">Já é associado? Atualize o contato</h2>
+        <p className="mt-2 max-w-3xl text-sm">
+          A associação já pede estes dados ao associado: nome, e-mail, WhatsApp, cônjuge e ocupação.
+          Quem ainda vai entrar pede a ficha acima. Quem já é associado preenche aqui. As respostas
+          continuam no mesmo formulário da secretaria.
+        </p>
+        <iframe
+          title="Recadastramento de contato do associado"
+          src={`${ORG.memberForm}?embedded=true`}
+          className="mt-4 h-[40rem] w-full border border-ink/15 bg-surface"
+        />
+        <a className="mt-3 inline-block font-semibold text-green underline" href={ORG.memberForm}>
+          Abrir o formulário em página inteira
+        </a>
+      </section>
 
       <section className="mx-auto max-w-5xl px-4">
         <h2 className="font-serif text-2xl">Convênios com condição escrita</h2>
