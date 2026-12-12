@@ -10,7 +10,7 @@ export const Route = createFileRoute("/sede")({
 const floors = [
   {
     title: "Primeiro piso",
-    body: "Salão de festas, cantina, cozinha e cancha de bocha. O material publicado cita capacidades diferentes para o salão: 120, 250 e até 300 pessoas. A lotação válida é a confirmada pela secretaria.",
+    body: "Salão de festas, cantina, cozinha e cancha de bocha. A lotação do salão é confirmada na reserva.",
   },
   {
     title: "Segundo piso",
@@ -18,7 +18,7 @@ const floors = [
   },
   {
     title: "Terceiro piso",
-    body: "Salas comerciais. Sem metragem nem ocupação publicadas.",
+    body: "Salas comerciais.",
   },
 ];
 
@@ -28,7 +28,7 @@ function Sede() {
       <PageIntro
         kicker="Sede"
         title="1.200 m² em Anita Garibaldi, desde 2004."
-        lede="Inaugurada em 21 de novembro de 2004. O texto público ainda diz que, em 2014, a sede passava por obra de acessibilidade e segurança. Não há atualização desse ponto."
+        lede="Inaugurada em 21 de novembro de 2004, com 1.200 m² em três pavimentos."
       />
       <div className="mx-auto grid max-w-5xl gap-4 px-4 py-8 md:grid-cols-3">
         {floors.map((floor) => (

@@ -22,7 +22,7 @@ const facts = [
   ["Modalidades", "Regular, intensivo, conversação, preparatório de proficiência, viagem e intercâmbio."],
   ["Carga", "3 horas, uma vez por semana. 51 horas por semestre. Curso completo em 3 anos."],
   ["Calendário", "Regular: março a junho e agosto a novembro. Intensivo: janeiro, fevereiro e julho."],
-  ["Turnos", "Matutino, vespertino e noturno. A página diz que as matrículas estão abertas."],
+  ["Turnos", "Matutino, vespertino e noturno. Matrículas abertas."],
   ["Material", "Nuovo Progetto Italiano nos regulares e intensivos."],
   ["Imersão", "Cozinha, cinema e literatura, além da aula."],
   ["Preço", "Informado na matrícula. Sócio e dependente têm 10% no regular, intensivo e conversação, fora VIP e semi-VIP."],
@@ -44,7 +44,7 @@ function Curso() {
         <div>
           <img
             src={asset("/midia/curso.png")}
-            alt="Ilustração de monumentos italianos usada na página do curso."
+            alt="Curso de italiano."
             className="mb-6 w-full border border-ink/15"
           />
           <dl className="divide-y divide-ink/15 border border-ink/15 bg-surface">
@@ -69,7 +69,7 @@ function Curso() {
         >
           <h2 className="font-serif text-xl">Reservar vaga</h2>
           <p className="mt-2 text-sm text-muted">
-            Não há sistema de matrícula aqui. O botão abre o WhatsApp da secretaria com o texto pronto.
+            A secretaria confirma a vaga pelo WhatsApp.
           </p>
           <label className="mt-4 block text-sm font-semibold" htmlFor="nome">
             Nome

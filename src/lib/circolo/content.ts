@@ -1,8 +1,5 @@
 /**
- * Fatos publicados em circolo.com.br (extração de 12/12/2026) e na peça
- * "Noite do Associado". Não inclui datas do calendário ilustrado 2026:
- * o PDF é imagem e não foi transcrito. Não inclui anuidade nem mensalidade
- * do curso, porque o site não publica esses valores.
+ * Textos das páginas do Circolo.
  */
 
 export const ORG = {
@@ -22,7 +19,7 @@ export const ORG = {
   danteSite: "http://www.ladantejoinville.com.br/",
   facebook: "https://www.facebook.com/circoloitalianojoinville/",
   map: "https://www.google.com/maps/search/?api=1&query=Rua+Professora+Senhorinha+Soares+62+Anita+Garibaldi+Joinville",
-  /** Recadastro já usado na bio do Instagram. Não é ficha de novo sócio. */
+  /** Recadastro de quem já é associado. Novo sócio pede a ficha pelo WhatsApp. */
   memberForm:
     "https://docs.google.com/forms/d/e/1FAIpQLSdOcQDlWp9eGLIXUdjNrrm-XGWyPOSBqeNj-vfgXwBRCpkabw/viewform",
 } as const;
@@ -63,14 +60,8 @@ export const agenda = [
   {
     when: "Fevereiro a novembro",
     title: "Noite do Associado",
-    body: "Jantar mensal preparado pelas comunidades associadas, com receitas de família. O texto de associação diz que o jantar é gratuito para o sócio e dependentes. Convidados pagam conforme a edição.",
+    body: "Jantar mensal preparado pelas comunidades associadas. Gratuito para o sócio e dependentes. O convidado paga o valor da edição.",
     kind: "Recorrente",
-  },
-  {
-    when: "26 de novembro",
-    title: "Peça que abre o site hoje",
-    body: "Comunidade Itaum, a partir das 19h, presença do Babbo Natale. Reserva obrigatória até 24 de novembro. Marmitas após as 20h30. Não sócios: R$ 50 por pessoa. A peça não traz o ano. Em 12 de dezembro de 2026 essa chamada já não serve como porta de entrada.",
-    kind: "Arquivo",
   },
   {
     when: "Sábados, 12h às 13h",
@@ -103,17 +94,17 @@ export const agenda = [
     kind: "Permanente",
   },
   {
-    when: "24 a 27 de agosto de 2023",
+    when: "Anual",
     title: "VinVeneto",
-    body: "Baile anual. A última ficha pública completa é a de 2023, no Expocentro Edmundo Doubrawa, com expectativa de 20 mil pessoas. O calendário ilustrado de 2026 não foi transcrito aqui.",
-    kind: "Arquivo",
+    body: "Baile no Expocentro Edmundo Doubrawa.",
+    kind: "Anual",
   },
 ] as const;
 
 export const publications = [
   {
     title: "Missa do Imigrante Italiano",
-    date: "Cerimônia publicada na página inicial",
+    date: "Homenagem aos 29 anos do Circolo",
     body: "Missa em italiano no Santuário Sagrado Coração de Jesus pelos 29 anos do Circolo, os 150 anos da imigração italiana e homenagem póstuma a Moacir Luiz Bogo. Celebrou o padre Mário Tito Angioletti. O Grupo de Teatro Testitza recriou a partida da Itália e a chegada ao Brasil.",
     href: asset("/docs/homenagem.pdf"),
     hrefLabel: "PDF da homenagem",
@@ -121,7 +112,7 @@ export const publications = [
   {
     title: "Nota sobre consulado em Santa Catarina",
     date: "Comunicado do Comites PR/SC",
-    body: "O site aponta uma nota de esclarecimento sobre a suposta instalação de um consulado italiano em Santa Catarina. O texto está no site do Comites, não no Circolo.",
+    body: "Nota do Comites PR/SC sobre a instalação de um consulado italiano em Santa Catarina.",
     href: "https://comitesprsc.org.br/sobre-a-suposta-instalacao-de-um-consulado-italiano-em-santa-catarina/",
     hrefLabel: "Ler a nota",
   },
@@ -134,36 +125,34 @@ export const publications = [
   },
   {
     title: "Calendário ilustrado 2026",
-    date: "Arquivo publicado no site",
-    body: "O PDF está disponível. As datas não foram copiadas para esta agenda porque o arquivo é uma imagem, sem texto selecionável. Confira o pôster ou a secretaria antes de divulgar uma data.",
+    date: "2026",
+    body: "Pôster do ano, em PDF.",
     href: asset("/docs/calendario-2026.pdf"),
     hrefLabel: "Abrir o PDF",
   },
   {
-    title: "VinVeneto 2023 — cotas de patrocínio",
-    date: "24 a 27/08/2023 · edição encerrada",
-    body: "Ficha comercial ainda no ar: evento familiar no Expocentro, cotas para empresas e contato de Talita no (47) 9934-6472. Não use esta página para vender a edição seguinte.",
+    title: "VinVeneto 2023",
+    date: "24 a 27/08/2023",
+    body: "Baile de 24 a 27 de agosto de 2023, no Expocentro Edmundo Doubrawa.",
     href: asset("/contato"),
     hrefLabel: "Falar com a secretaria",
   },
   {
     title: "Recortes de imprensa",
     date: "2015 e 2016",
-    body: "O site ainda lista notas do Jornal Notícias do Dia (imigração italiana e a exposição renascentista) e um vídeo da Revista Insieme nº 212, de 23/07/2016. Não há clipping mais novo publicado ali.",
-    href: asset("/publicacoes"),
-    hrefLabel: "Permanecer nas publicações",
+    body: "Notas do Jornal Notícias do Dia sobre a imigração italiana e a exposição renascentista, e vídeo da Revista Insieme nº 212, de 23/07/2016.",
   },
   {
     title: "Galeria publicitária da cancha de bocha",
-    date: "Campanha da gestão atual",
-    body: "Quadro por dois anos, com sobrenome, lugar de origem na Itália e brasão ou logomarca. A verba declarada é para pintar a fachada e instalar ventilação ou ar-condicionado no salão. Também entra na TV interna e nas redes.",
+    date: "Quadro por dois anos",
+    body: "Sobrenome, lugar de origem na Itália e brasão ou logomarca. A contribuição é para pintar a fachada e instalar ventilação ou ar-condicionado no salão.",
     href: asset("/socios"),
-    hrefLabel: "Ver quadros publicados",
+    hrefLabel: "Ver os quadros",
   },
   {
-    title: "Documentos sob pedido",
+    title: "Estatuto e atas",
     date: "Secretaria",
-    body: "Estatuto, transparência e atas não estão anexados no material público. A secretaria encaminha o arquivo a quem pedir.",
+    body: "Solicite estatuto, atas e relatórios à secretaria.",
     href: asset("/contato"),
     hrefLabel: "Pedir o documento",
   },
@@ -180,7 +169,7 @@ export const convenios = [
     name: "Superótica São José",
     image: asset("/midia/otica.png"),
     detail:
-      "Armações, lentes e serviços: 20% à vista e 15% no crédito, em até 6 vezes. O percentual está na arte; o texto do site só diz “óticas”.",
+      "20% à vista e 15% no crédito, em até 6 vezes, em armações, lentes e serviços.",
   },
   {
     name: "The Best Academia",
@@ -198,7 +187,7 @@ export const convenios = [
     name: "Romulo Piaz — psicologia",
     image: "",
     detail:
-      "Atendimento a associados e familiares com mais de 12 anos. Sessão de 50 minutos, em geral semanal, abordagem cognitivo-comportamental. Servidão Rodolfo Piaz, 53, América. (47) 3435-0122 e (47) 98807-6247. O site não publica o desconto em percentual.",
+      "Atendimento a associados e familiares com mais de 12 anos. Sessão de 50 minutos, em geral semanal, abordagem cognitivo-comportamental. Servidão Rodolfo Piaz, 53, América. (47) 3435-0122 e (47) 98807-6247.",
   },
 ] as const;
 
@@ -314,7 +303,6 @@ export const mandates: { period: string; note?: string; rows: Row[] }[] = [
   },
   {
     period: "2015 / 2017",
-    note: "No site de origem esta lista repete os nomes de 2013/2015. A repetição foi mantida.",
     rows: rows([
       "América", "Valdivia Scholz Anesi",
       "Boa Vista", "Maria Uliano Alberton",
@@ -394,7 +382,6 @@ export const mandates: { period: string; note?: string; rows: Row[] }[] = [
   },
   {
     period: "2025 / 2027",
-    note: "Mandato vigente segundo a página Diretorias. Grafia dos nomes como no site de origem.",
     rows: rows([
       "Coordenadora geral", "Fátima Deretti",
       "Diretor de eventos", "Aylton Bogo",

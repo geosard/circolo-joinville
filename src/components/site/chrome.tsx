@@ -110,7 +110,7 @@ export function SiteFooter() {
           <p className="mt-2">Escola Dante Alighieri {ORG.dantePhone}</p>
         </div>
         <div className="text-sm">
-          <p className="font-semibold">No site</p>
+          <p className="font-semibold">Páginas</p>
           <ul className="mt-2 space-y-1">
             <li><Link className="underline" to="/curso">Curso de italiano</Link></li>
             <li><Link className="underline" to="/agenda">Agenda</Link></li>
@@ -182,7 +182,7 @@ export function Pagination({
 export function EmptyPage({ to }: { to: "/agenda" | "/publicacoes" | "/socios" | "/diretorias" }) {
   return (
     <p className="bg-surface p-6 text-ink">
-      Esta página da lista não existe.{" "}
+      Não há itens nesta página.{" "}
       <Link to={to} search={{ page: 1 }} className="font-semibold text-green underline">
         Voltar à página 1
       </Link>

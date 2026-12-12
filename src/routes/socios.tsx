@@ -28,19 +28,18 @@ function Socios() {
       <PageIntro
         kicker="Sócios"
         title="Ser sócio"
-        lede="O associado e os dependentes têm jantar mensal, biblioteca, espaço social e descontos. O valor da contribuição anual é passado pela secretaria — não consta no material público."
+        lede="Jantar mensal, biblioteca, espaço social e descontos. A contribuição anual é informada na secretaria."
       />
       <div className="mx-auto grid max-w-5xl gap-8 px-4 py-8 lg:grid-cols-[1fr_16rem]">
         <div>
-          <h2 className="font-serif text-2xl">O que o site promete</h2>
+          <h2 className="font-serif text-2xl">O que o associado tem</h2>
           <ul className="mt-4 list-disc space-y-2 pl-5 text-sm">
             {vantagens.map((item) => (
               <li key={item}>{item}</li>
             ))}
           </ul>
           <p className="mt-4 text-sm text-muted">
-            A peça de 26/11 cobra R$ 50 do não sócio. Isso combina com jantar grátis para quem é associado,
-            mas o valor do convidado pode mudar a cada edição. Não tratei R$ 50 como tabela fixa.
+            O jantar mensal é gratuito para o associado e os dependentes. O convidado paga o valor da edição.
           </p>
         </div>
         <a
@@ -54,9 +53,7 @@ function Socios() {
       <section id="cadastro" className="mx-auto max-w-5xl px-4 pb-4">
         <h2 className="font-serif text-2xl">Já é associado? Atualize o contato</h2>
         <p className="mt-2 max-w-3xl text-sm">
-          A associação já pede estes dados ao associado: nome, e-mail, WhatsApp, cônjuge e ocupação.
-          Quem ainda vai entrar pede a ficha acima. Quem já é associado preenche aqui. As respostas
-          continuam no mesmo formulário da secretaria.
+          Se você já é associado, atualize nome, e-mail, WhatsApp, cônjuge e ocupação. Para associar-se, peça a ficha acima.
         </p>
         <iframe
           title="Recadastramento de contato do associado"
@@ -69,17 +66,13 @@ function Socios() {
       </section>
 
       <section className="mx-auto max-w-5xl px-4">
-        <h2 className="font-serif text-2xl">Convênios com condição escrita</h2>
+        <h2 className="font-serif text-2xl">Convênios</h2>
         <div className="mt-4 grid gap-4 md:grid-cols-2">
           {convenios.map((item) => (
             <article key={item.name} className="flex gap-4 border border-ink/15 bg-surface p-4">
               {item.image ? (
                 <img src={item.image} alt="" className="h-16 w-16 object-contain" />
-              ) : (
-                <div className="flex h-16 w-16 items-center justify-center border border-ink/15 text-xs font-semibold">
-                  Sem logo
-                </div>
-              )}
+              ) : null}
               <div>
                 <h3 className="font-semibold">{item.name}</h3>
                 <p className="mt-1 text-sm">{item.detail}</p>
@@ -87,15 +80,12 @@ function Socios() {
             </article>
           ))}
         </div>
-        <p className="mt-4 text-sm text-muted">
-          O material antigo também mostra as marcas Gidion e um logotipo sem nome legível, sem percentual escrito.
-        </p>
       </section>
 
       <section className="mx-auto max-w-5xl px-4 py-8">
-        <h2 className="font-serif text-2xl">Quadros publicados na cancha</h2>
+        <h2 className="font-serif text-2xl">Quadros na cancha de bocha</h2>
         <p className="mt-2 max-w-3xl text-sm text-muted">
-          A origem na Itália só aparece quando está escrita na imagem. São {quadros.length} quadros, em páginas de {SIZE}.
+          Famílias com quadro na cancha. São {quadros.length} quadros.
         </p>
         {valid ? (
           <ul className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">

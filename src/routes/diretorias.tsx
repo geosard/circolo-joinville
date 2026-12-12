@@ -18,8 +18,8 @@ function Diretorias() {
     <div>
       <PageIntro
         kicker="Diretorias"
-        title="Mandatos como o site os publica."
-        lede="Coordenação publicada para 2025/2027: Fátima Deretti e, nos eventos, Aylton Bogo. Os nomes seguem a grafia da página de origem. O mandato 2015/2017 repete 2013/2015 nessa página."
+        title="Diretorias"
+        lede="Coordenação 2025/2027: Fátima Deretti. Diretor de eventos: Aylton Bogo."
       />
       <div className="mx-auto max-w-5xl space-y-6 px-4 py-8">
         {valid ? (
@@ -33,7 +33,7 @@ function Diretorias() {
                 <thead>
                   <tr className="border-b border-ink/15">
                     <th className="px-4 py-2 font-semibold">Função ou comunidade</th>
-                    <th className="px-4 py-2 font-semibold">Nome publicado</th>
+                    <th className="px-4 py-2 font-semibold">Nome</th>
                   </tr>
                 </thead>
                 <tbody>

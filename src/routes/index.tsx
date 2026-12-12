@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ORG, asset, waLink } from "@/lib/circolo/content";
+import { asset } from "@/lib/circolo/content";
 
 export const Route = createFileRoute("/")({
   component: Home,
@@ -47,8 +47,8 @@ function Home() {
         <article className="border border-ink/15 bg-surface p-5">
           <h2 className="font-serif text-2xl">Noite do Associado</h2>
           <p className="mt-2 text-sm text-muted">
-            De fevereiro a novembro, uma comunidade prepara o jantar. Associado e dependente não pagam
-            o jantar. A edição de 26 de novembro, da Comunidade Itaum, já encerrou as reservas.
+            De fevereiro a novembro, uma comunidade prepara o jantar. Associado e dependente não pagam.
+            A próxima data é informada pela secretaria.
           </p>
           <Link to="/agenda" className="mt-4 inline-block font-semibold text-green underline">
             Ver a agenda
@@ -64,31 +64,6 @@ function Home() {
             Ver condições
           </Link>
         </article>
-      </section>
-
-      <section className="mx-auto grid max-w-5xl gap-6 px-4 pb-4 md:grid-cols-[14rem_1fr] md:items-start">
-        <img
-          src={asset("/midia/noite-associado.png")}
-          alt="Peça da Noite do Associado de 26 de novembro, Comunidade Itaum, R$ 50 para não sócios."
-          className="w-full border border-ink/15"
-        />
-        <div>
-          <h2 className="font-serif text-2xl">Noite do Associado</h2>
-          <p className="mt-3 text-base">
-            Jantar das comunidades, com reserva pelo WhatsApp {ORG.whatsappDisplay}. A última peça
-            publicada é a de 26 de novembro: Comunidade Itaum, a partir das 19h, Babbo Natale,
-            marmitas após as 20h30, não sócios a R$ 50. O prazo de reserva era 24 de novembro.
-          </p>
-          <p className="mt-3 text-sm text-muted">
-            A próxima data sai pela secretaria. Esta página não antecipa o calendário.
-          </p>
-          <a
-            className="mt-4 inline-flex h-12 items-center bg-green px-5 font-semibold text-paper"
-            href={waLink("Olá! Quero saber a data da próxima Noite do Associado.")}
-          >
-            Perguntar a data
-          </a>
-        </div>
       </section>
     </div>
   );

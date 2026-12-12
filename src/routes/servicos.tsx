@@ -15,7 +15,7 @@ const items = [
   {
     href: "/agenda" as const,
     title: "Agenda",
-    body: "Noite do Associado, rádio, cursos e exposição. Cada página traz a lista inteira, com numeração.",
+    body: "Noite do Associado, rádio, cursos e exposição.",
   },
   {
     href: "/socios" as const,
@@ -34,8 +34,8 @@ function Servicos() {
     <div>
       <PageIntro
         kicker="Serviços"
-        title="Quatro portas. O resto é arquivo."
-        lede="Curso, agenda, associação e locação da sede. A agência consular honorária fica em endereço próprio, fora deste balcão."
+        title="Curso, agenda, associação e locação."
+        lede="O que a secretaria atende neste endereço. A agência consular honorária atende em endereço próprio."
       />
       <div className="mx-auto grid max-w-5xl gap-4 px-4 py-8 md:grid-cols-2">
         {items.map((item) => (
@@ -48,15 +48,12 @@ function Servicos() {
       <section className="mx-auto max-w-5xl px-4">
         <h2 className="font-serif text-2xl">Agência consular</h2>
         <p className="mt-3 max-w-3xl text-sm">
-          Não é balcão da secretaria do Circolo. A página própria informa Rua Dona Francisca, 8300,
-          Perini Business Park, bloco 9, módulo D. Telefones (47) 3842-1897 e (47) 99747-0039.
-          Segunda a sexta, 9h às 12h e 13h30 às 16h30. E-mail secretaria@agenciaconsularjoinville.com.br.
-          Outra página do mesmo site ainda mostra Rua Dona Francisca, 1113, sala 602. Use o endereço
-          da página da agência e confirme antes de encaminhar alguém.
+          Rua Dona Francisca, 8300, Perini Business Park, bloco 9, módulo D. Telefones (47) 3842-1897 e
+          (47) 99747-0039. Segunda a sexta, 9h às 12h e 13h30 às 16h30.
+          E-mail secretaria@agenciaconsularjoinville.com.br.
         </p>
         <p className="mt-3 max-w-3xl text-sm">
-          Assessoria jurídica independente, citada no site: Studio Legale, stolf@studiolegale.adv.br,
-          (47) 3029-2307. Não é a secretaria.
+          Assessoria jurídica: Studio Legale, stolf@studiolegale.adv.br, (47) 3029-2307.
         </p>
       </section>
     </div>

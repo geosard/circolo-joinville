@@ -1,8 +1,6 @@
-# Proposta de site — Circolo Italiano di Joinville
+# Circolo Italiano di Joinville
 
-Isto **não** é o site oficial. O site em produção da associação continua em [circolo.com.br](https://www.circolo.com.br/).
-
-A versão para mostrar nesta conversa está em GitHub Pages:
+Versão para o visitante. Não substitui o site oficial em [circolo.com.br](https://www.circolo.com.br/).
 
 **https://geosard.github.io/circolo-joinville/**
 
@@ -11,13 +9,11 @@ A versão para mostrar nesta conversa está em GitHub Pages:
 | Pasta | Conteúdo |
 |---|---|
 | `docs/` | Site estático publicado no GitHub Pages |
-| `src/` | Páginas, textos e componentes desta proposta |
-| `public/` | Imagens, PDFs e favicon usados na proposta |
+| `src/` | Páginas e textos |
+| `public/` | Imagens, PDFs e favicon |
 
-Não é um aplicativo npm independente. Falta o ambiente em que a proposta foi montada. O que se abre no navegador é a pasta `docs/`.
+O que se abre no navegador é a pasta `docs/`.
 
 ## Páginas
 
 Início, Sobre, Sede, Serviços, Curso, Agenda, Sócios, Publicações, Diretorias, Contato.
-
-Textos usam só o que o site atual e a peça da Noite do Associado publicam. Preço do curso e valor da anuidade não foram inventados: a página manda pedir à secretaria.

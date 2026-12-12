@@ -17,8 +17,8 @@ function Contato() {
     <div>
       <PageIntro
         kicker="Contato"
-        title="Um telefone, um horário, um endereço."
-        lede="O site oficial imprime estes dados no rodapé. Outros cadastros divergem. A divergência está escrita embaixo, não escondida."
+        title="Secretaria"
+        lede="WhatsApp, e-mail e endereço da sede."
       />
       <div className="mx-auto grid max-w-5xl gap-8 px-4 py-8 md:grid-cols-2">
         <section className="space-y-4 text-sm">
@@ -54,26 +54,10 @@ function Contato() {
               Facebook do Circolo
             </a>
           </p>
-          <h2 className="pt-4 font-serif text-2xl">O que não bate</h2>
-          <ul className="list-disc space-y-2 pl-5">
-            <li>
-              Cadastros públicos listam também o telefone (47) 3455-0665 e o e-mail circolo.joi@terra.com.br.
-              O site do Circolo não usa esses contatos no rodapé.
-            </li>
-            <li>
-              Diretórios comerciais mostram expediente das 9h às 18h, e quinta até mais tarde. O rodapé do
-              site diz 13h30 às 18h. A exposição abre 9h–11h e 14h–21h. São três horários publicados.
-            </li>
-            <li>
-              Agência consular: Rua Dona Francisca, 8300, Perini Business Park, bloco 9, módulo D.
-              (47) 3842-1897 e (47) 99747-0039. 9h–12h e 13h30–16h30.
-              secretaria@agenciaconsularjoinville.com.br. A página de atividades ainda cita outro endereço.
-            </li>
-          </ul>
         </section>
         <form className="border border-ink/15 bg-surface p-5" onSubmit={(event) => event.preventDefault()}>
           <h2 className="font-serif text-xl">Mensagem</h2>
-          <p className="mt-2 text-sm text-muted">Abre o WhatsApp. Nada é gravado neste site.</p>
+          <p className="mt-2 text-sm text-muted">A mensagem abre o WhatsApp da secretaria.</p>
           <label className="mt-4 block text-sm font-semibold" htmlFor="contato-nome">
             Nome
           </label>

@@ -18,8 +18,8 @@ function AgendaPage() {
     <div>
       <PageIntro
         kicker="Agenda"
-        title="O que se repete e o que já passou."
-        lede="O que se repete no ano e o que já encerrou. O calendário em PDF está abaixo. Data que não aparece aqui ainda não foi confirmada pela secretaria."
+        title="Agenda"
+        lede="Noite do Associado, rádio, cursos e exposição. A próxima data da Noite é informada pela secretaria."
       />
       <div className="mx-auto max-w-5xl px-4 py-8">
         {valid ? (

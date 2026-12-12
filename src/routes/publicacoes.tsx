@@ -18,8 +18,8 @@ function Publicacoes() {
     <div>
       <PageIntro
         kicker="Publicações"
-        title="O que está escrito, com a data que tem."
-        lede="Comunicados, o livro e o calendário em PDF. A lista é paginada."
+        title="Publicações"
+        lede="Comunicados, o livro e o calendário."
       />
       <div className="mx-auto max-w-5xl px-4 py-8">
         {valid ? (
@@ -29,9 +29,11 @@ function Publicacoes() {
                 <p className="text-sm font-semibold text-green">{item.date}</p>
                 <h2 className="mt-1 font-serif text-2xl">{item.title}</h2>
                 <p className="mt-2 text-sm">{item.body}</p>
-                <a className="mt-3 inline-block font-semibold text-green underline" href={item.href}>
-                  {item.hrefLabel}
-                </a>
+                {"href" in item && item.href ? (
+                  <a className="mt-3 inline-block font-semibold text-green underline" href={item.href}>
+                    {item.hrefLabel}
+                  </a>
+                ) : null}
               </li>
             ))}
           </ol>
