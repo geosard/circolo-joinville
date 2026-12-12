@@ -16,6 +16,7 @@ export const Route = createRootRoute({
           "Associação cultural italiana em Joinville. Curso de italiano, Noite do Associado, sede e convênios para sócios.",
       },
       { name: "theme-color", content: "#1e4636" },
+      { name: "robots", content: "noindex, nofollow" },
     ],
     links: [
       { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },

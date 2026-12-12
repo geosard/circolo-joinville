@@ -9,6 +9,13 @@ export function SiteHeader() {
 
   return (
     <header className="sticky top-0 z-40 border-b border-ink/15 bg-surface">
+      <p className="bg-green px-4 py-2 text-center text-sm text-paper">
+        Protótipo. O site oficial é{" "}
+        <a className="underline" href="https://www.circolo.com.br/">
+          circolo.com.br
+        </a>
+        .
+      </p>
       <div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-4 py-3">
         <Link to="/" className="flex items-center gap-3" onClick={() => setOpen(false)}>
           <img

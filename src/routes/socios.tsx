@@ -90,6 +90,16 @@ function Socios() {
         <h2 className="font-serif text-2xl">Quadros na cancha de bocha</h2>
         <p className="mt-2 max-w-3xl text-sm text-muted">
           Famílias com quadro na cancha. São {quadros.length} quadros. Toque no quadro para ampliar.
+          O quadro leva o sobrenome, a origem italiana e o brasão. Fica por dois anos. A contribuição
+          pinta a fachada e instala ventilação ou ar-condicionado.
+        </p>
+        <p className="mt-4">
+          <a
+            href={waLink("Olá. Quero informações para colocar um quadro na cancha de bocha.")}
+            className="inline-flex h-12 items-center bg-green px-5 font-semibold text-paper"
+          >
+            Quero um quadro
+          </a>
         </p>
         {valid ? (
           <ul className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
