@@ -8,6 +8,16 @@ export const Route = createFileRoute("/")({
 function Home() {
   return (
     <div>
+      <section className="bg-paper">
+        <img
+          src={asset("/midia/fachada.jpg")}
+          alt="Fachada da sede do Circolo Italiano di Joinville."
+          width={940}
+          height={350}
+          className="mx-auto h-auto w-full max-w-5xl"
+        />
+      </section>
+
       <section className="border-b border-ink/15 bg-green text-paper">
         <div className="mx-auto grid max-w-5xl gap-8 px-4 py-10 md:grid-cols-[1fr_16rem] md:items-center">
           <div>
@@ -64,6 +74,18 @@ function Home() {
             Ver condições
           </Link>
         </article>
+      </section>
+
+      <section className="mx-auto max-w-5xl px-4 pb-8">
+        <Link to="/curso" className="block">
+          <img
+            src={asset("/midia/dante-banner.jpg")}
+            alt="Curso de italiano da Società Dante Alighieri, Comitato di Joinville."
+            width={940}
+            height={350}
+            className="h-auto w-full border border-ink/15"
+          />
+        </Link>
       </section>
     </div>
   );
