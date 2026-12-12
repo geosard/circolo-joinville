@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { useEffect, useRef, useState } from "react";
 import { EmptyPage, PageIntro, Pagination } from "@/components/site/chrome";
 import { convenios, ORG, quadros, readPage, slicePage, waLink } from "@/lib/circolo/content";
 
@@ -19,9 +20,12 @@ const vantagens = [
   "Curso de língua italiana, com o desconto do convênio Dante.",
 ];
 
+type Quadro = (typeof quadros)[number];
+
 function Socios() {
   const page = Route.useSearch().page ?? 1;
   const { pages, rows, valid } = slicePage(quadros, page, SIZE);
+  const [aberto, setAberto] = useState<Quadro | null>(null);
 
   return (
     <div>
@@ -85,14 +89,24 @@ function Socios() {
       <section className="mx-auto max-w-5xl px-4 py-8">
         <h2 className="font-serif text-2xl">Quadros na cancha de bocha</h2>
         <p className="mt-2 max-w-3xl text-sm text-muted">
-          Famílias com quadro na cancha. São {quadros.length} quadros.
+          Famílias com quadro na cancha. São {quadros.length} quadros. Toque no quadro para ampliar.
         </p>
         {valid ? (
           <ul className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {rows.map((quadro) => (
               <li key={quadro.file} className="border border-ink/15 bg-surface">
-                <img src={quadro.file} alt={`Quadro da família ${quadro.nome}`} className="h-40 w-full object-cover" />
-                <p className="p-3 text-sm font-semibold">{quadro.nome}</p>
+                <button
+                  type="button"
+                  className="block w-full text-left"
+                  onClick={() => setAberto(quadro)}
+                >
+                  <img
+                    src={quadro.file}
+                    alt={`Quadro da família ${quadro.nome}`}
+                    className="h-40 w-full object-cover"
+                  />
+                  <p className="p-3 text-sm font-semibold">{quadro.nome}</p>
+                </button>
               </li>
             ))}
           </ul>
@@ -103,6 +117,56 @@ function Socios() {
         )}
         <Pagination page={valid ? page : 0} pages={pages} to="/socios" />
       </section>
+      <QuadroAmpliado quadro={aberto} onClose={() => setAberto(null)} />
     </div>
+  );
+}
+
+function QuadroAmpliado({ quadro, onClose }: { quadro: Quadro | null; onClose: () => void }) {
+  const ref = useRef<HTMLDialogElement>(null);
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    if (quadro && !el.open) el.showModal();
+    if (!quadro && el.open) el.close();
+  }, [quadro]);
+
+  return (
+    <dialog
+      ref={ref}
+      aria-label={quadro ? `Quadro da família ${quadro.nome}` : "Quadro"}
+      className="max-h-[92vh] w-[min(100%-1.5rem,36rem)] border border-ink/15 bg-surface p-3 backdrop:bg-ink/70"
+      onClose={onClose}
+      onClick={(event) => {
+        const rect = event.currentTarget.getBoundingClientRect();
+        const inside =
+          event.clientX >= rect.left &&
+          event.clientX <= rect.right &&
+          event.clientY >= rect.top &&
+          event.clientY <= rect.bottom;
+        if (!inside) onClose();
+      }}
+    >
+      {quadro ? (
+        <>
+          <div className="mb-3 flex items-center justify-between gap-3">
+            <p className="font-semibold">{quadro.nome}</p>
+            <button
+              type="button"
+              className="inline-flex h-11 items-center border border-ink/20 bg-paper px-4 font-semibold"
+              onClick={onClose}
+            >
+              Fechar
+            </button>
+          </div>
+          <img
+            src={quadro.file}
+            alt={`Quadro da família ${quadro.nome}`}
+            className="max-h-[75vh] w-full object-contain"
+          />
+        </>
+      ) : null}
+    </dialog>
   );
 }
